@@ -1,0 +1,1 @@
+The eSport community is growing bigger and bigger every year and the industry is expected to be worth $23 billion by the year 2020. Many eSport companies are adopting cryptocurrency to their platforms and [gaming cryptocurrency](https://esportcoins.com) is the next big trend. Anyone can invest in cryptocurrency for gamers and get in early on an ICO
